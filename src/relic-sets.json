@@ -1,0 +1,145 @@
+{
+ "source": "Ensembles de tolérance relevés sur la page « Ensembles de tolérance » enregistrée par l'utilisateur (usage personnel)",
+ "tolerance": [
+  {
+   "id": "toleranceecrasement",
+   "name": "Tolérance Écrasement",
+   "corruption": "Écrasement",
+   "three": "Tolérance Écrasement +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "astral",
+    "hyxxis",
+    "aktar",
+    "sorgott"
+   ]
+  },
+  {
+   "id": "tolerancemanabrutal",
+   "name": "Tolérance Mana brutal",
+   "corruption": "Mana brutal",
+   "three": "Tolérance Mana brutal +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "obscurite",
+    "koltmos",
+    "sakiel"
+   ]
+  },
+  {
+   "id": "tolerancegel",
+   "name": "Tolérance Gel",
+   "corruption": "Gel",
+   "three": "Tolérance Gel +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "eau",
+    "yskara"
+   ]
+  },
+  {
+   "id": "toleranceetourdissement",
+   "name": "Tolérance Étourdissement",
+   "corruption": "Étourdissement",
+   "three": "Tolérance Étourdissement +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "feu",
+    "ulgorim",
+    "galvos"
+   ]
+  },
+  {
+   "id": "toleranceparalysie",
+   "name": "Tolérance Paralysie",
+   "corruption": "Paralysie",
+   "three": "Tolérance Paralysie +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "terre",
+    "lumiere"
+   ]
+  },
+  {
+   "id": "tolerancecauchemar",
+   "name": "Tolérance Cauchemar",
+   "corruption": "Cauchemar",
+   "three": "Tolérance Cauchemar +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "vent",
+    "pentiax"
+   ]
+  },
+  {
+   "id": "toleranceconfusion",
+   "name": "Tolérance Confusion",
+   "corruption": "Confusion",
+   "three": "Tolérance Confusion +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "eau",
+    "pentiax"
+   ]
+  },
+  {
+   "id": "tolerancefatigue",
+   "name": "Tolérance Fatigue",
+   "corruption": "Fatigue",
+   "three": "Tolérance Fatigue +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "vent",
+    "yskara",
+    "aktar"
+   ]
+  },
+  {
+   "id": "toleranceputrefaction",
+   "name": "Tolérance Putréfaction",
+   "corruption": "Putréfaction",
+   "three": "Tolérance Putréfaction +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "lumiere",
+    "ulgorim",
+    "koltmos"
+   ]
+  },
+  {
+   "id": "tolerancemanaardent",
+   "name": "Tolérance Mana ardent",
+   "corruption": "Mana ardent",
+   "three": "Tolérance Mana ardent +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "feu",
+    "obscurite",
+    "hyxxis",
+    "sorgott"
+   ]
+  },
+  {
+   "id": "toleranceatrophie",
+   "name": "Tolérance Atrophie",
+   "corruption": "Atrophie",
+   "three": "Tolérance Atrophie +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "astral",
+    "galvos"
+   ]
+  },
+  {
+   "id": "tolerancenecrose",
+   "name": "Tolérance Nécrose",
+   "corruption": "Nécrose",
+   "three": "Tolérance Nécrose +50 %",
+   "five": "PV +20 %, ATQ +20 %, DÉF +20 %",
+   "bosses": [
+    "terre",
+    "sakiel"
+   ]
+  }
+ ]
+}

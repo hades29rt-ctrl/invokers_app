@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #020617;
+}
+
+/* Fenêtre d'overlay : fond transparent pour laisser voir le jeu. */
+html.overlay,
+html.overlay body {
+  background: transparent;
+}

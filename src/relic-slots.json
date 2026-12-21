@@ -1,0 +1,286 @@
+{
+ "source": "Statistiques autorisées par emplacement et éveil requis des accessoires, relevés sur les pages « Emplacements » et « Accessoires » enregistrées par l'utilisateur (usage personnel)",
+ "slots": {
+  "casque": {
+   "main": [
+    "PV"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ]
+  },
+  "plastron": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ],
+   "subs": [
+    "ATQ",
+    "DÉF",
+    "PV",
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ]
+  },
+  "ceinture": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ],
+   "subs": [
+    "ATQ",
+    "DÉF",
+    "PV",
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ]
+  },
+  "arme": {
+   "main": [
+    "ATQ"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ]
+  },
+  "epauliere": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %"
+   ],
+   "subs": [
+    "ATQ",
+    "DÉF",
+    "PV",
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ]
+  },
+  "gant": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ],
+   "subs": [
+    "ATQ",
+    "DÉF",
+    "PV",
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ]
+  },
+  "chaussures": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "VIT dépl."
+   ],
+   "subs": [
+    "ATQ",
+    "DÉF",
+    "PV",
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ]
+  },
+  "bouclier": {
+   "main": [
+    "DÉF"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ]
+  },
+  "amulette": {
+   "main": [
+    "ATQ",
+    "DÉF"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ],
+   "unlock": 0
+  },
+  "boucles": {
+   "main": [
+    "PV"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit.",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ],
+   "unlock": 2
+  },
+  "banniere": {
+   "main": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "Taux crit.",
+    "DGT crit."
+   ],
+   "subs": [
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana",
+    "Instinct"
+   ],
+   "unlock": 4
+  },
+  "talisman": {
+   "main": [
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Gén. mana"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Instinct"
+   ],
+   "unlock": 5
+  },
+  "calice": {
+   "main": [
+    "PRÉ",
+    "RÉS",
+    "Instinct"
+   ],
+   "subs": [
+    "ATQ %",
+    "DÉF %",
+    "PV %",
+    "PRÉ",
+    "RÉS",
+    "VIT combo",
+    "VIT comp.",
+    "Récup. comp.",
+    "Instinct"
+   ],
+   "unlock": 6
+  }
+ }
+}

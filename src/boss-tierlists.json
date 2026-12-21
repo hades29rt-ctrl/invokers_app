@@ -1,0 +1,2435 @@
+{
+ "source": "Tier lists par boss relevées sur les pages enregistrées par l'utilisateur (score algorithmique du site ; usage personnel)",
+ "bosses": {
+  "sedula": {
+   "name": "Sedula",
+   "entries": [
+    {
+     "slug": "virtus",
+     "tier": "SS",
+     "score": 98.4
+    },
+    {
+     "slug": "skoloss",
+     "tier": "SS",
+     "score": 91.3
+    },
+    {
+     "slug": "stade",
+     "tier": "SS",
+     "score": 98.8
+    },
+    {
+     "slug": "sakamoji",
+     "tier": "SS",
+     "score": 98.5
+    },
+    {
+     "slug": "aethis",
+     "tier": "SS",
+     "score": 97.9
+    },
+    {
+     "slug": "devi",
+     "tier": "SS",
+     "score": 96.6
+    },
+    {
+     "slug": "kosmi",
+     "tier": "SS",
+     "score": 94.8
+    },
+    {
+     "slug": "thalbrennar",
+     "tier": "SS",
+     "score": 94.1
+    },
+    {
+     "slug": "shadek",
+     "tier": "SS",
+     "score": 93.5
+    },
+    {
+     "slug": "marilla",
+     "tier": "SS",
+     "score": 98.6
+    },
+    {
+     "slug": "kanraku",
+     "tier": "SS",
+     "score": 93.4
+    },
+    {
+     "slug": "kris",
+     "tier": "SS",
+     "score": 91.4
+    },
+    {
+     "slug": "crestelle",
+     "tier": "SS",
+     "score": 98.7
+    },
+    {
+     "slug": "asprill",
+     "tier": "SS",
+     "score": 98.4
+    },
+    {
+     "slug": "khrono",
+     "tier": "SS",
+     "score": 97.7
+    },
+    {
+     "slug": "sebastin",
+     "tier": "SS",
+     "score": 96.1
+    },
+    {
+     "slug": "giiya",
+     "tier": "SS",
+     "score": 96.1
+    },
+    {
+     "slug": "nirvelle",
+     "tier": "SS",
+     "score": 95.1
+    },
+    {
+     "slug": "jutsubo",
+     "tier": "SS",
+     "score": 94.7
+    },
+    {
+     "slug": "saducine",
+     "tier": "SS",
+     "score": 93.0
+    },
+    {
+     "slug": "gralmund",
+     "tier": "SS",
+     "score": 90.4
+    },
+    {
+     "slug": "tassia",
+     "tier": "SS",
+     "score": 90.3
+    },
+    {
+     "slug": "luxare",
+     "tier": "SS",
+     "score": 90.0
+    },
+    {
+     "slug": "tatsulow",
+     "tier": "S",
+     "score": 89.2
+    },
+    {
+     "slug": "valentu",
+     "tier": "S",
+     "score": 87.3
+    },
+    {
+     "slug": "ulsos",
+     "tier": "S",
+     "score": 86.7
+    },
+    {
+     "slug": "furnos",
+     "tier": "S",
+     "score": 86.0
+    },
+    {
+     "slug": "gladstone",
+     "tier": "S",
+     "score": 84.6
+    },
+    {
+     "slug": "kyoze",
+     "tier": "S",
+     "score": 84.2
+    },
+    {
+     "slug": "ruthos",
+     "tier": "S",
+     "score": 82.3
+    },
+    {
+     "slug": "tuskax",
+     "tier": "S",
+     "score": 89.8
+    },
+    {
+     "slug": "dusca",
+     "tier": "S",
+     "score": 89.5
+    },
+    {
+     "slug": "matescu",
+     "tier": "S",
+     "score": 89.1
+    },
+    {
+     "slug": "roxxi-gumm",
+     "tier": "S",
+     "score": 87.9
+    },
+    {
+     "slug": "nistoru",
+     "tier": "S",
+     "score": 86.0
+    },
+    {
+     "slug": "nautila",
+     "tier": "S",
+     "score": 83.7
+    },
+    {
+     "slug": "cezal",
+     "tier": "S",
+     "score": 81.6
+    },
+    {
+     "slug": "azuma",
+     "tier": "S",
+     "score": 81.2
+    },
+    {
+     "slug": "durboll",
+     "tier": "S",
+     "score": 80.5
+    },
+    {
+     "slug": "sildrea",
+     "tier": "S",
+     "score": 80.2
+    },
+    {
+     "slug": "ardell",
+     "tier": "S",
+     "score": 80.0
+    },
+    {
+     "slug": "vanato",
+     "tier": "S",
+     "score": 88.3
+    },
+    {
+     "slug": "aumnis",
+     "tier": "S",
+     "score": 88.0
+    },
+    {
+     "slug": "grimnall",
+     "tier": "S",
+     "score": 86.1
+    },
+    {
+     "slug": "senhachi",
+     "tier": "S",
+     "score": 86.0
+    },
+    {
+     "slug": "ozmol",
+     "tier": "S",
+     "score": 84.4
+    },
+    {
+     "slug": "lucentia",
+     "tier": "S",
+     "score": 82.9
+    },
+    {
+     "slug": "mawzo",
+     "tier": "S",
+     "score": 82.2
+    },
+    {
+     "slug": "sarienne",
+     "tier": "S",
+     "score": 80.9
+    },
+    {
+     "slug": "aldous",
+     "tier": "S",
+     "score": 80.2
+    },
+    {
+     "slug": "plaxi",
+     "tier": "S",
+     "score": 88.7
+    },
+    {
+     "slug": "plumia",
+     "tier": "S",
+     "score": 88.4
+    },
+    {
+     "slug": "akrila",
+     "tier": "S",
+     "score": 88.0
+    },
+    {
+     "slug": "charvaine",
+     "tier": "S",
+     "score": 87.9
+    },
+    {
+     "slug": "quinnto",
+     "tier": "S",
+     "score": 85.5
+    },
+    {
+     "slug": "ravizia",
+     "tier": "S",
+     "score": 85.3
+    },
+    {
+     "slug": "setira",
+     "tier": "S",
+     "score": 85.3
+    },
+    {
+     "slug": "syzoa",
+     "tier": "S",
+     "score": 84.3
+    },
+    {
+     "slug": "lumisa",
+     "tier": "S",
+     "score": 83.8
+    },
+    {
+     "slug": "fulrik",
+     "tier": "S",
+     "score": 83.5
+    },
+    {
+     "slug": "panno",
+     "tier": "S",
+     "score": 83.3
+    },
+    {
+     "slug": "zirthia",
+     "tier": "S",
+     "score": 82.4
+    },
+    {
+     "slug": "thylsa",
+     "tier": "S",
+     "score": 80.1
+    },
+    {
+     "slug": "gondo",
+     "tier": "A",
+     "score": 79.6
+    },
+    {
+     "slug": "confar",
+     "tier": "A",
+     "score": 78.9
+    },
+    {
+     "slug": "kryxa",
+     "tier": "A",
+     "score": 78.2
+    },
+    {
+     "slug": "caladras",
+     "tier": "A",
+     "score": 77.0
+    },
+    {
+     "slug": "kandra",
+     "tier": "A",
+     "score": 76.9
+    },
+    {
+     "slug": "kolan",
+     "tier": "A",
+     "score": 74.2
+    },
+    {
+     "slug": "lazenne",
+     "tier": "A",
+     "score": 72.4
+    },
+    {
+     "slug": "brandis",
+     "tier": "A",
+     "score": 79.5
+    },
+    {
+     "slug": "raziel",
+     "tier": "A",
+     "score": 79.3
+    },
+    {
+     "slug": "vakia",
+     "tier": "A",
+     "score": 79.2
+    },
+    {
+     "slug": "sanctus",
+     "tier": "A",
+     "score": 78.4
+    },
+    {
+     "slug": "kollodon",
+     "tier": "A",
+     "score": 78.2
+    },
+    {
+     "slug": "gawara",
+     "tier": "A",
+     "score": 78.0
+    },
+    {
+     "slug": "lektrine",
+     "tier": "A",
+     "score": 77.3
+    },
+    {
+     "slug": "gurgos",
+     "tier": "A",
+     "score": 77.2
+    },
+    {
+     "slug": "nyctra",
+     "tier": "A",
+     "score": 76.9
+    },
+    {
+     "slug": "volkam",
+     "tier": "A",
+     "score": 76.2
+    },
+    {
+     "slug": "slugg",
+     "tier": "A",
+     "score": 74.8
+    },
+    {
+     "slug": "incizza",
+     "tier": "A",
+     "score": 74.2
+    },
+    {
+     "slug": "cataphrax",
+     "tier": "A",
+     "score": 73.5
+    },
+    {
+     "slug": "vagur",
+     "tier": "A",
+     "score": 73.1
+    },
+    {
+     "slug": "iristeia",
+     "tier": "A",
+     "score": 72.5
+    },
+    {
+     "slug": "sitri",
+     "tier": "A",
+     "score": 72.3
+    },
+    {
+     "slug": "granvil",
+     "tier": "A",
+     "score": 71.8
+    },
+    {
+     "slug": "lithat",
+     "tier": "A",
+     "score": 70.9
+    },
+    {
+     "slug": "zalasi",
+     "tier": "A",
+     "score": 70.3
+    },
+    {
+     "slug": "moros",
+     "tier": "A",
+     "score": 79.5
+    },
+    {
+     "slug": "sodama",
+     "tier": "A",
+     "score": 78.2
+    },
+    {
+     "slug": "kisanka",
+     "tier": "A",
+     "score": 78.1
+    },
+    {
+     "slug": "ivory",
+     "tier": "A",
+     "score": 77.2
+    },
+    {
+     "slug": "falrae",
+     "tier": "A",
+     "score": 75.8
+    },
+    {
+     "slug": "wrakk",
+     "tier": "A",
+     "score": 73.2
+    },
+    {
+     "slug": "aleksu",
+     "tier": "A",
+     "score": 73.1
+    },
+    {
+     "slug": "ricklow",
+     "tier": "A",
+     "score": 72.9
+    },
+    {
+     "slug": "kaelis",
+     "tier": "A",
+     "score": 71.6
+    },
+    {
+     "slug": "alasinthe",
+     "tier": "A",
+     "score": 71.0
+    },
+    {
+     "slug": "veyna",
+     "tier": "A",
+     "score": 70.2
+    },
+    {
+     "slug": "zhine",
+     "tier": "A",
+     "score": 76.8
+    },
+    {
+     "slug": "pyla",
+     "tier": "A",
+     "score": 74.6
+    },
+    {
+     "slug": "yusasa",
+     "tier": "A",
+     "score": 71.2
+    },
+    {
+     "slug": "dylaine",
+     "tier": "A",
+     "score": 70.6
+    },
+    {
+     "slug": "rikharel",
+     "tier": "B",
+     "score": 67.4
+    },
+    {
+     "slug": "gohshu",
+     "tier": "B",
+     "score": 66.5
+    },
+    {
+     "slug": "atanna",
+     "tier": "B",
+     "score": 65.8
+    },
+    {
+     "slug": "kalistia",
+     "tier": "B",
+     "score": 65.7
+    },
+    {
+     "slug": "battarok",
+     "tier": "B",
+     "score": 63.5
+    },
+    {
+     "slug": "belmor",
+     "tier": "B",
+     "score": 63.0
+    },
+    {
+     "slug": "durlag",
+     "tier": "B",
+     "score": 69.8
+    },
+    {
+     "slug": "erdix",
+     "tier": "B",
+     "score": 69.5
+    },
+    {
+     "slug": "vorak",
+     "tier": "B",
+     "score": 69.0
+    },
+    {
+     "slug": "moldak",
+     "tier": "B",
+     "score": 68.7
+    },
+    {
+     "slug": "sethisal",
+     "tier": "B",
+     "score": 68.1
+    },
+    {
+     "slug": "benkoro",
+     "tier": "B",
+     "score": 68.0
+    },
+    {
+     "slug": "hasuna",
+     "tier": "B",
+     "score": 66.7
+    },
+    {
+     "slug": "almea",
+     "tier": "B",
+     "score": 66.0
+    },
+    {
+     "slug": "sabi",
+     "tier": "B",
+     "score": 65.4
+    },
+    {
+     "slug": "gyllad",
+     "tier": "B",
+     "score": 65.2
+    },
+    {
+     "slug": "tenso",
+     "tier": "B",
+     "score": 65.0
+    },
+    {
+     "slug": "gemm",
+     "tier": "B",
+     "score": 64.7
+    },
+    {
+     "slug": "skrimp",
+     "tier": "B",
+     "score": 64.4
+    },
+    {
+     "slug": "fenrich",
+     "tier": "B",
+     "score": 64.2
+    },
+    {
+     "slug": "tamana",
+     "tier": "B",
+     "score": 64.0
+    },
+    {
+     "slug": "orvadal",
+     "tier": "B",
+     "score": 62.6
+    },
+    {
+     "slug": "hundrik",
+     "tier": "B",
+     "score": 62.5
+    },
+    {
+     "slug": "caileth",
+     "tier": "B",
+     "score": 61.8
+    },
+    {
+     "slug": "tyxil",
+     "tier": "B",
+     "score": 61.3
+    },
+    {
+     "slug": "rynn",
+     "tier": "B",
+     "score": 61.0
+    },
+    {
+     "slug": "ortak",
+     "tier": "B",
+     "score": 60.9
+    },
+    {
+     "slug": "lusis",
+     "tier": "B",
+     "score": 60.4
+    },
+    {
+     "slug": "taranis",
+     "tier": "B",
+     "score": 67.8
+    },
+    {
+     "slug": "redd-riot",
+     "tier": "B",
+     "score": 67.4
+    },
+    {
+     "slug": "vinris",
+     "tier": "B",
+     "score": 66.8
+    },
+    {
+     "slug": "sabado",
+     "tier": "B",
+     "score": 66.1
+    },
+    {
+     "slug": "orchira",
+     "tier": "B",
+     "score": 65.7
+    },
+    {
+     "slug": "kera",
+     "tier": "B",
+     "score": 65.6
+    },
+    {
+     "slug": "vaelith",
+     "tier": "B",
+     "score": 64.9
+    },
+    {
+     "slug": "avria",
+     "tier": "B",
+     "score": 64.1
+    },
+    {
+     "slug": "madalea",
+     "tier": "B",
+     "score": 63.1
+    },
+    {
+     "slug": "rilven",
+     "tier": "B",
+     "score": 60.7
+    },
+    {
+     "slug": "corvith",
+     "tier": "B",
+     "score": 60.5
+    },
+    {
+     "slug": "humi",
+     "tier": "B",
+     "score": 60.1
+    },
+    {
+     "slug": "tonhaka",
+     "tier": "B",
+     "score": 65.5
+    },
+    {
+     "slug": "zenneris",
+     "tier": "B",
+     "score": 65.1
+    },
+    {
+     "slug": "arissa",
+     "tier": "B",
+     "score": 62.5
+    },
+    {
+     "slug": "kravul",
+     "tier": "B",
+     "score": 61.9
+    },
+    {
+     "slug": "anarose",
+     "tier": "B",
+     "score": 61.1
+    },
+    {
+     "slug": "orielle",
+     "tier": "B",
+     "score": 60.0
+    },
+    {
+     "slug": "annis",
+     "tier": "C",
+     "score": 58.9
+    },
+    {
+     "slug": "bastrel",
+     "tier": "C",
+     "score": 57.6
+    },
+    {
+     "slug": "granus",
+     "tier": "C",
+     "score": 55.9
+    },
+    {
+     "slug": "brotten",
+     "tier": "C",
+     "score": 55.5
+    },
+    {
+     "slug": "bryneth",
+     "tier": "C",
+     "score": 55.0
+    },
+    {
+     "slug": "ballus",
+     "tier": "C",
+     "score": 54.1
+    },
+    {
+     "slug": "ganbuku",
+     "tier": "C",
+     "score": 52.2
+    },
+    {
+     "slug": "sinndra",
+     "tier": "C",
+     "score": 59.8
+    },
+    {
+     "slug": "silanth",
+     "tier": "C",
+     "score": 58.7
+    },
+    {
+     "slug": "cordus",
+     "tier": "C",
+     "score": 58.0
+    },
+    {
+     "slug": "bruk",
+     "tier": "C",
+     "score": 58.0
+    },
+    {
+     "slug": "nioko",
+     "tier": "C",
+     "score": 57.7
+    },
+    {
+     "slug": "stolkist",
+     "tier": "C",
+     "score": 57.3
+    },
+    {
+     "slug": "klissa",
+     "tier": "C",
+     "score": 56.6
+    },
+    {
+     "slug": "garnatt",
+     "tier": "C",
+     "score": 56.5
+    },
+    {
+     "slug": "arami",
+     "tier": "C",
+     "score": 56.4
+    },
+    {
+     "slug": "brunna",
+     "tier": "C",
+     "score": 55.4
+    },
+    {
+     "slug": "dannos",
+     "tier": "C",
+     "score": 55.4
+    },
+    {
+     "slug": "benierre",
+     "tier": "C",
+     "score": 55.2
+    },
+    {
+     "slug": "volgang",
+     "tier": "C",
+     "score": 54.4
+    },
+    {
+     "slug": "mafis",
+     "tier": "C",
+     "score": 54.2
+    },
+    {
+     "slug": "malgar",
+     "tier": "C",
+     "score": 54.0
+    },
+    {
+     "slug": "misuke",
+     "tier": "C",
+     "score": 53.7
+    },
+    {
+     "slug": "paralia",
+     "tier": "C",
+     "score": 53.6
+    },
+    {
+     "slug": "zirdel",
+     "tier": "C",
+     "score": 53.1
+    },
+    {
+     "slug": "dosoji",
+     "tier": "C",
+     "score": 53.1
+    },
+    {
+     "slug": "astri",
+     "tier": "C",
+     "score": 53.0
+    },
+    {
+     "slug": "stullda",
+     "tier": "C",
+     "score": 53.0
+    },
+    {
+     "slug": "kotsuga",
+     "tier": "C",
+     "score": 53.0
+    },
+    {
+     "slug": "lothac",
+     "tier": "C",
+     "score": 52.5
+    },
+    {
+     "slug": "hara",
+     "tier": "C",
+     "score": 52.3
+    },
+    {
+     "slug": "ranath",
+     "tier": "C",
+     "score": 51.9
+    },
+    {
+     "slug": "braith",
+     "tier": "C",
+     "score": 51.8
+    },
+    {
+     "slug": "hammon",
+     "tier": "C",
+     "score": 51.7
+    },
+    {
+     "slug": "kimoku",
+     "tier": "C",
+     "score": 51.6
+    },
+    {
+     "slug": "syrenna",
+     "tier": "C",
+     "score": 51.3
+    },
+    {
+     "slug": "leander",
+     "tier": "C",
+     "score": 51.3
+    },
+    {
+     "slug": "roddin",
+     "tier": "C",
+     "score": 51.1
+    },
+    {
+     "slug": "clarus",
+     "tier": "C",
+     "score": 51.0
+    },
+    {
+     "slug": "rekki",
+     "tier": "C",
+     "score": 50.9
+    },
+    {
+     "slug": "elinis",
+     "tier": "C",
+     "score": 50.8
+    },
+    {
+     "slug": "liruna",
+     "tier": "C",
+     "score": 50.7
+    },
+    {
+     "slug": "stonn",
+     "tier": "C",
+     "score": 50.5
+    },
+    {
+     "slug": "vos",
+     "tier": "C",
+     "score": 50.2
+    },
+    {
+     "slug": "akara",
+     "tier": "C",
+     "score": 49.3
+    },
+    {
+     "slug": "shibami",
+     "tier": "C",
+     "score": 59.5
+    },
+    {
+     "slug": "vunden",
+     "tier": "C",
+     "score": 57.8
+    },
+    {
+     "slug": "selisa",
+     "tier": "C",
+     "score": 57.1
+    },
+    {
+     "slug": "grunid",
+     "tier": "C",
+     "score": 56.1
+    },
+    {
+     "slug": "kalix",
+     "tier": "C",
+     "score": 55.4
+    },
+    {
+     "slug": "rudgar",
+     "tier": "C",
+     "score": 55.2
+    },
+    {
+     "slug": "atriu",
+     "tier": "C",
+     "score": 54.2
+    },
+    {
+     "slug": "desmara",
+     "tier": "C",
+     "score": 53.9
+    },
+    {
+     "slug": "ignar",
+     "tier": "C",
+     "score": 53.0
+    },
+    {
+     "slug": "stila",
+     "tier": "C",
+     "score": 51.8
+    },
+    {
+     "slug": "prisella",
+     "tier": "C",
+     "score": 51.4
+    },
+    {
+     "slug": "bea",
+     "tier": "C",
+     "score": 50.8
+    },
+    {
+     "slug": "mulla",
+     "tier": "C",
+     "score": 49.9
+    },
+    {
+     "slug": "droviss",
+     "tier": "C",
+     "score": 48.7
+    },
+    {
+     "slug": "torann",
+     "tier": "D",
+     "score": 47.3
+    },
+    {
+     "slug": "renesse",
+     "tier": "D",
+     "score": 45.1
+    },
+    {
+     "slug": "remile",
+     "tier": "D",
+     "score": 44.3
+    },
+    {
+     "slug": "grakka",
+     "tier": "D",
+     "score": 44.3
+    },
+    {
+     "slug": "jatoe",
+     "tier": "D",
+     "score": 42.8
+    },
+    {
+     "slug": "rano",
+     "tier": "D",
+     "score": 41.9
+    },
+    {
+     "slug": "mellia",
+     "tier": "D",
+     "score": 41.6
+    },
+    {
+     "slug": "ruesca",
+     "tier": "D",
+     "score": 39.3
+    },
+    {
+     "slug": "jyuka",
+     "tier": "D",
+     "score": 39.2
+    },
+    {
+     "slug": "klare",
+     "tier": "D",
+     "score": 38.4
+    },
+    {
+     "slug": "darus",
+     "tier": "D",
+     "score": 38.3
+    },
+    {
+     "slug": "dinea",
+     "tier": "D",
+     "score": 38.2
+    },
+    {
+     "slug": "lukos",
+     "tier": "D",
+     "score": 37.1
+    },
+    {
+     "slug": "kottra",
+     "tier": "D",
+     "score": 36.9
+    },
+    {
+     "slug": "bowrai",
+     "tier": "D",
+     "score": 36.6
+    },
+    {
+     "slug": "vixara",
+     "tier": "D",
+     "score": 36.4
+    },
+    {
+     "slug": "dimistia",
+     "tier": "D",
+     "score": 44.6
+    },
+    {
+     "slug": "noltis",
+     "tier": "D",
+     "score": 41.3
+    },
+    {
+     "slug": "bosko",
+     "tier": "D",
+     "score": 40.1
+    },
+    {
+     "slug": "hallea",
+     "tier": "D",
+     "score": 47.5
+    },
+    {
+     "slug": "rufin",
+     "tier": "D",
+     "score": 47.4
+    },
+    {
+     "slug": "gillum",
+     "tier": "D",
+     "score": 44.2
+    },
+    {
+     "slug": "mazzen",
+     "tier": "D",
+     "score": 44.1
+    },
+    {
+     "slug": "solnor",
+     "tier": "D",
+     "score": 43.8
+    },
+    {
+     "slug": "thiselle",
+     "tier": "D",
+     "score": 41.7
+    },
+    {
+     "slug": "ranme",
+     "tier": "D",
+     "score": 41.6
+    },
+    {
+     "slug": "meldrun",
+     "tier": "D",
+     "score": 41.0
+    },
+    {
+     "slug": "kamiwa",
+     "tier": "D",
+     "score": 39.4
+    },
+    {
+     "slug": "sivuun",
+     "tier": "D",
+     "score": 36.8
+    },
+    {
+     "slug": "evelise",
+     "tier": "E",
+     "score": 35.8
+    },
+    {
+     "slug": "chaddeus",
+     "tier": "E",
+     "score": 34.6
+    },
+    {
+     "slug": "morriga",
+     "tier": "E",
+     "score": 31.6
+    },
+    {
+     "slug": "shalla",
+     "tier": "E",
+     "score": 31.5
+    }
+   ]
+  },
+  "sorgott": {
+   "name": "Sorgott",
+   "entries": [
+    {
+     "slug": "valentu",
+     "tier": "SS",
+     "score": 98.7
+    },
+    {
+     "slug": "kyoze",
+     "tier": "SS",
+     "score": 98.5
+    },
+    {
+     "slug": "virtus",
+     "tier": "SS",
+     "score": 92.3
+    },
+    {
+     "slug": "kosmi",
+     "tier": "SS",
+     "score": 100.0
+    },
+    {
+     "slug": "aethis",
+     "tier": "SS",
+     "score": 98.7
+    },
+    {
+     "slug": "devi",
+     "tier": "SS",
+     "score": 97.3
+    },
+    {
+     "slug": "shadek",
+     "tier": "SS",
+     "score": 94.2
+    },
+    {
+     "slug": "dusca",
+     "tier": "SS",
+     "score": 93.9
+    },
+    {
+     "slug": "erdix",
+     "tier": "SS",
+     "score": 90.5
+    },
+    {
+     "slug": "sakamoji",
+     "tier": "SS",
+     "score": 90.2
+    },
+    {
+     "slug": "kris",
+     "tier": "SS",
+     "score": 99.5
+    },
+    {
+     "slug": "marilla",
+     "tier": "SS",
+     "score": 98.9
+    },
+    {
+     "slug": "mawzo",
+     "tier": "SS",
+     "score": 98.2
+    },
+    {
+     "slug": "crestelle",
+     "tier": "SS",
+     "score": 100.0
+    },
+    {
+     "slug": "jutsubo",
+     "tier": "SS",
+     "score": 100.0
+    },
+    {
+     "slug": "setira",
+     "tier": "SS",
+     "score": 98.7
+    },
+    {
+     "slug": "panno",
+     "tier": "SS",
+     "score": 98.4
+    },
+    {
+     "slug": "khrono",
+     "tier": "SS",
+     "score": 97.8
+    },
+    {
+     "slug": "sebastin",
+     "tier": "SS",
+     "score": 96.2
+    },
+    {
+     "slug": "tassia",
+     "tier": "SS",
+     "score": 93.7
+    },
+    {
+     "slug": "saducine",
+     "tier": "SS",
+     "score": 93.1
+    },
+    {
+     "slug": "kandra",
+     "tier": "S",
+     "score": 81.2
+    },
+    {
+     "slug": "matescu",
+     "tier": "S",
+     "score": 89.3
+    },
+    {
+     "slug": "stade",
+     "tier": "S",
+     "score": 89.1
+    },
+    {
+     "slug": "roxxi-gumm",
+     "tier": "S",
+     "score": 88.6
+    },
+    {
+     "slug": "thalbrennar",
+     "tier": "S",
+     "score": 83.7
+    },
+    {
+     "slug": "azuma",
+     "tier": "S",
+     "score": 83.5
+    },
+    {
+     "slug": "sildrea",
+     "tier": "S",
+     "score": 82.5
+    },
+    {
+     "slug": "cezal",
+     "tier": "S",
+     "score": 82.3
+    },
+    {
+     "slug": "kanraku",
+     "tier": "S",
+     "score": 84.5
+    },
+    {
+     "slug": "akrila",
+     "tier": "S",
+     "score": 88.1
+    },
+    {
+     "slug": "giiya",
+     "tier": "S",
+     "score": 86.7
+    },
+    {
+     "slug": "asprill",
+     "tier": "S",
+     "score": 86.1
+    },
+    {
+     "slug": "syzoa",
+     "tier": "S",
+     "score": 84.3
+    },
+    {
+     "slug": "nirvelle",
+     "tier": "S",
+     "score": 83.0
+    },
+    {
+     "slug": "skoloss",
+     "tier": "A",
+     "score": 78.2
+    },
+    {
+     "slug": "tatsulow",
+     "tier": "A",
+     "score": 76.8
+    },
+    {
+     "slug": "ulsos",
+     "tier": "A",
+     "score": 75.6
+    },
+    {
+     "slug": "furnos",
+     "tier": "A",
+     "score": 73.3
+    },
+    {
+     "slug": "gladstone",
+     "tier": "A",
+     "score": 72.1
+    },
+    {
+     "slug": "ruthos",
+     "tier": "A",
+     "score": 70.5
+    },
+    {
+     "slug": "tuskax",
+     "tier": "A",
+     "score": 79.0
+    },
+    {
+     "slug": "lektrine",
+     "tier": "A",
+     "score": 77.9
+    },
+    {
+     "slug": "gurgos",
+     "tier": "A",
+     "score": 77.8
+    },
+    {
+     "slug": "brandis",
+     "tier": "A",
+     "score": 77.2
+    },
+    {
+     "slug": "iristeia",
+     "tier": "A",
+     "score": 74.5
+    },
+    {
+     "slug": "nistoru",
+     "tier": "A",
+     "score": 74.0
+    },
+    {
+     "slug": "lithat",
+     "tier": "A",
+     "score": 72.8
+    },
+    {
+     "slug": "vakia",
+     "tier": "A",
+     "score": 72.4
+    },
+    {
+     "slug": "slugg",
+     "tier": "A",
+     "score": 72.4
+    },
+    {
+     "slug": "durboll",
+     "tier": "A",
+     "score": 70.5
+    },
+    {
+     "slug": "nautila",
+     "tier": "A",
+     "score": 70.3
+    },
+    {
+     "slug": "aumnis",
+     "tier": "A",
+     "score": 77.4
+    },
+    {
+     "slug": "grimnall",
+     "tier": "A",
+     "score": 76.6
+    },
+    {
+     "slug": "vanato",
+     "tier": "A",
+     "score": 76.0
+    },
+    {
+     "slug": "senhachi",
+     "tier": "A",
+     "score": 75.1
+    },
+    {
+     "slug": "kisanka",
+     "tier": "A",
+     "score": 73.9
+    },
+    {
+     "slug": "lucentia",
+     "tier": "A",
+     "score": 73.7
+    },
+    {
+     "slug": "ozmol",
+     "tier": "A",
+     "score": 73.2
+    },
+    {
+     "slug": "sarienne",
+     "tier": "A",
+     "score": 71.9
+    },
+    {
+     "slug": "aldous",
+     "tier": "A",
+     "score": 71.1
+    },
+    {
+     "slug": "ricklow",
+     "tier": "A",
+     "score": 70.6
+    },
+    {
+     "slug": "gralmund",
+     "tier": "A",
+     "score": 78.9
+    },
+    {
+     "slug": "fulrik",
+     "tier": "A",
+     "score": 78.8
+    },
+    {
+     "slug": "zirthia",
+     "tier": "A",
+     "score": 78.1
+    },
+    {
+     "slug": "luxare",
+     "tier": "A",
+     "score": 77.1
+    },
+    {
+     "slug": "plaxi",
+     "tier": "A",
+     "score": 75.7
+    },
+    {
+     "slug": "plumia",
+     "tier": "A",
+     "score": 75.5
+    },
+    {
+     "slug": "thylsa",
+     "tier": "A",
+     "score": 75.3
+    },
+    {
+     "slug": "charvaine",
+     "tier": "A",
+     "score": 75.1
+    },
+    {
+     "slug": "ravizia",
+     "tier": "A",
+     "score": 74.1
+    },
+    {
+     "slug": "quinnto",
+     "tier": "A",
+     "score": 73.2
+    },
+    {
+     "slug": "lumisa",
+     "tier": "A",
+     "score": 71.4
+    },
+    {
+     "slug": "gohshu",
+     "tier": "B",
+     "score": 69.8
+    },
+    {
+     "slug": "kolan",
+     "tier": "B",
+     "score": 69.7
+    },
+    {
+     "slug": "gondo",
+     "tier": "B",
+     "score": 68.0
+    },
+    {
+     "slug": "confar",
+     "tier": "B",
+     "score": 67.7
+    },
+    {
+     "slug": "kryxa",
+     "tier": "B",
+     "score": 66.9
+    },
+    {
+     "slug": "caladras",
+     "tier": "B",
+     "score": 65.6
+    },
+    {
+     "slug": "rikharel",
+     "tier": "B",
+     "score": 63.5
+    },
+    {
+     "slug": "lazenne",
+     "tier": "B",
+     "score": 61.9
+    },
+    {
+     "slug": "moldak",
+     "tier": "B",
+     "score": 69.1
+    },
+    {
+     "slug": "kollodon",
+     "tier": "B",
+     "score": 68.7
+    },
+    {
+     "slug": "ardell",
+     "tier": "B",
+     "score": 68.5
+    },
+    {
+     "slug": "raziel",
+     "tier": "B",
+     "score": 68.2
+    },
+    {
+     "slug": "sanctus",
+     "tier": "B",
+     "score": 68.2
+    },
+    {
+     "slug": "nyctra",
+     "tier": "B",
+     "score": 67.8
+    },
+    {
+     "slug": "gawara",
+     "tier": "B",
+     "score": 67.0
+    },
+    {
+     "slug": "volkam",
+     "tier": "B",
+     "score": 66.4
+    },
+    {
+     "slug": "caileth",
+     "tier": "B",
+     "score": 65.5
+    },
+    {
+     "slug": "vagur",
+     "tier": "B",
+     "score": 64.7
+    },
+    {
+     "slug": "cataphrax",
+     "tier": "B",
+     "score": 64.5
+    },
+    {
+     "slug": "incizza",
+     "tier": "B",
+     "score": 63.9
+    },
+    {
+     "slug": "hasuna",
+     "tier": "B",
+     "score": 63.1
+    },
+    {
+     "slug": "sitri",
+     "tier": "B",
+     "score": 62.2
+    },
+    {
+     "slug": "gemm",
+     "tier": "B",
+     "score": 61.3
+    },
+    {
+     "slug": "granvil",
+     "tier": "B",
+     "score": 61.2
+    },
+    {
+     "slug": "vorak",
+     "tier": "B",
+     "score": 60.8
+    },
+    {
+     "slug": "zalasi",
+     "tier": "B",
+     "score": 60.6
+    },
+    {
+     "slug": "durlag",
+     "tier": "B",
+     "score": 60.1
+    },
+    {
+     "slug": "moros",
+     "tier": "B",
+     "score": 69.8
+    },
+    {
+     "slug": "kera",
+     "tier": "B",
+     "score": 69.3
+    },
+    {
+     "slug": "sodama",
+     "tier": "B",
+     "score": 68.9
+    },
+    {
+     "slug": "falrae",
+     "tier": "B",
+     "score": 66.9
+    },
+    {
+     "slug": "ivory",
+     "tier": "B",
+     "score": 66.4
+    },
+    {
+     "slug": "wrakk",
+     "tier": "B",
+     "score": 64.3
+    },
+    {
+     "slug": "redd-riot",
+     "tier": "B",
+     "score": 63.9
+    },
+    {
+     "slug": "aleksu",
+     "tier": "B",
+     "score": 63.1
+    },
+    {
+     "slug": "alasinthe",
+     "tier": "B",
+     "score": 61.6
+    },
+    {
+     "slug": "kaelis",
+     "tier": "B",
+     "score": 61.6
+    },
+    {
+     "slug": "veyna",
+     "tier": "B",
+     "score": 60.9
+    },
+    {
+     "slug": "zhine",
+     "tier": "B",
+     "score": 65.5
+    },
+    {
+     "slug": "pyla",
+     "tier": "B",
+     "score": 63.7
+    },
+    {
+     "slug": "yusasa",
+     "tier": "B",
+     "score": 61.0
+    },
+    {
+     "slug": "dylaine",
+     "tier": "B",
+     "score": 60.4
+    },
+    {
+     "slug": "atanna",
+     "tier": "C",
+     "score": 56.8
+    },
+    {
+     "slug": "kalistia",
+     "tier": "C",
+     "score": 56.2
+    },
+    {
+     "slug": "battarok",
+     "tier": "C",
+     "score": 54.3
+    },
+    {
+     "slug": "belmor",
+     "tier": "C",
+     "score": 53.8
+    },
+    {
+     "slug": "granus",
+     "tier": "C",
+     "score": 52.9
+    },
+    {
+     "slug": "brotten",
+     "tier": "C",
+     "score": 52.4
+    },
+    {
+     "slug": "bryneth",
+     "tier": "C",
+     "score": 52.0
+    },
+    {
+     "slug": "annis",
+     "tier": "C",
+     "score": 50.2
+    },
+    {
+     "slug": "bastrel",
+     "tier": "C",
+     "score": 49.3
+    },
+    {
+     "slug": "sethisal",
+     "tier": "C",
+     "score": 59.9
+    },
+    {
+     "slug": "benkoro",
+     "tier": "C",
+     "score": 59.7
+    },
+    {
+     "slug": "gyllad",
+     "tier": "C",
+     "score": 58.7
+    },
+    {
+     "slug": "sabi",
+     "tier": "C",
+     "score": 57.6
+    },
+    {
+     "slug": "lusis",
+     "tier": "C",
+     "score": 57.2
+    },
+    {
+     "slug": "tamana",
+     "tier": "C",
+     "score": 57.0
+    },
+    {
+     "slug": "almea",
+     "tier": "C",
+     "score": 56.8
+    },
+    {
+     "slug": "tenso",
+     "tier": "C",
+     "score": 55.9
+    },
+    {
+     "slug": "skrimp",
+     "tier": "C",
+     "score": 55.3
+    },
+    {
+     "slug": "fenrich",
+     "tier": "C",
+     "score": 55.2
+    },
+    {
+     "slug": "hundrik",
+     "tier": "C",
+     "score": 55.1
+    },
+    {
+     "slug": "tyxil",
+     "tier": "C",
+     "score": 54.4
+    },
+    {
+     "slug": "orvadal",
+     "tier": "C",
+     "score": 53.8
+    },
+    {
+     "slug": "cordus",
+     "tier": "C",
+     "score": 52.7
+    },
+    {
+     "slug": "zirdel",
+     "tier": "C",
+     "score": 52.7
+    },
+    {
+     "slug": "rynn",
+     "tier": "C",
+     "score": 52.4
+    },
+    {
+     "slug": "ortak",
+     "tier": "C",
+     "score": 52.3
+    },
+    {
+     "slug": "silanth",
+     "tier": "C",
+     "score": 52.0
+    },
+    {
+     "slug": "sinndra",
+     "tier": "C",
+     "score": 51.4
+    },
+    {
+     "slug": "nioko",
+     "tier": "C",
+     "score": 50.7
+    },
+    {
+     "slug": "bruk",
+     "tier": "C",
+     "score": 49.9
+    },
+    {
+     "slug": "klissa",
+     "tier": "C",
+     "score": 49.8
+    },
+    {
+     "slug": "stolkist",
+     "tier": "C",
+     "score": 49.2
+    },
+    {
+     "slug": "brunna",
+     "tier": "C",
+     "score": 48.8
+    },
+    {
+     "slug": "arami",
+     "tier": "C",
+     "score": 48.5
+    },
+    {
+     "slug": "garnatt",
+     "tier": "C",
+     "score": 48.5
+    },
+    {
+     "slug": "taranis",
+     "tier": "C",
+     "score": 59.5
+    },
+    {
+     "slug": "vinris",
+     "tier": "C",
+     "score": 57.5
+    },
+    {
+     "slug": "vaelith",
+     "tier": "C",
+     "score": 57.2
+    },
+    {
+     "slug": "sabado",
+     "tier": "C",
+     "score": 56.9
+    },
+    {
+     "slug": "orchira",
+     "tier": "C",
+     "score": 56.5
+    },
+    {
+     "slug": "avria",
+     "tier": "C",
+     "score": 56.4
+    },
+    {
+     "slug": "madalea",
+     "tier": "C",
+     "score": 55.3
+    },
+    {
+     "slug": "shibami",
+     "tier": "C",
+     "score": 53.1
+    },
+    {
+     "slug": "humi",
+     "tier": "C",
+     "score": 52.9
+    },
+    {
+     "slug": "rilven",
+     "tier": "C",
+     "score": 52.2
+    },
+    {
+     "slug": "corvith",
+     "tier": "C",
+     "score": 52.0
+    },
+    {
+     "slug": "ignar",
+     "tier": "C",
+     "score": 51.3
+    },
+    {
+     "slug": "kalix",
+     "tier": "C",
+     "score": 49.7
+    },
+    {
+     "slug": "vunden",
+     "tier": "C",
+     "score": 49.7
+    },
+    {
+     "slug": "selisa",
+     "tier": "C",
+     "score": 49.1
+    },
+    {
+     "slug": "grunid",
+     "tier": "C",
+     "score": 48.3
+    },
+    {
+     "slug": "arissa",
+     "tier": "C",
+     "score": 58.7
+    },
+    {
+     "slug": "tonhaka",
+     "tier": "C",
+     "score": 55.9
+    },
+    {
+     "slug": "zenneris",
+     "tier": "C",
+     "score": 55.7
+    },
+    {
+     "slug": "kravul",
+     "tier": "C",
+     "score": 53.1
+    },
+    {
+     "slug": "anarose",
+     "tier": "C",
+     "score": 52.3
+    },
+    {
+     "slug": "orielle",
+     "tier": "C",
+     "score": 51.3
+    },
+    {
+     "slug": "ballus",
+     "tier": "D",
+     "score": 46.3
+    },
+    {
+     "slug": "ganbuku",
+     "tier": "D",
+     "score": 44.7
+    },
+    {
+     "slug": "torann",
+     "tier": "D",
+     "score": 40.2
+    },
+    {
+     "slug": "dannos",
+     "tier": "D",
+     "score": 47.6
+    },
+    {
+     "slug": "benierre",
+     "tier": "D",
+     "score": 47.5
+    },
+    {
+     "slug": "volgang",
+     "tier": "D",
+     "score": 46.7
+    },
+    {
+     "slug": "dosoji",
+     "tier": "D",
+     "score": 46.7
+    },
+    {
+     "slug": "mafis",
+     "tier": "D",
+     "score": 46.6
+    },
+    {
+     "slug": "stullda",
+     "tier": "D",
+     "score": 46.6
+    },
+    {
+     "slug": "akara",
+     "tier": "D",
+     "score": 46.6
+    },
+    {
+     "slug": "kotsuga",
+     "tier": "D",
+     "score": 46.5
+    },
+    {
+     "slug": "malgar",
+     "tier": "D",
+     "score": 46.4
+    },
+    {
+     "slug": "kimoku",
+     "tier": "D",
+     "score": 46.2
+    },
+    {
+     "slug": "misuke",
+     "tier": "D",
+     "score": 46.2
+    },
+    {
+     "slug": "lothac",
+     "tier": "D",
+     "score": 46.1
+    },
+    {
+     "slug": "paralia",
+     "tier": "D",
+     "score": 46.0
+    },
+    {
+     "slug": "hara",
+     "tier": "D",
+     "score": 45.9
+    },
+    {
+     "slug": "elinis",
+     "tier": "D",
+     "score": 45.7
+    },
+    {
+     "slug": "astri",
+     "tier": "D",
+     "score": 45.6
+    },
+    {
+     "slug": "braith",
+     "tier": "D",
+     "score": 45.6
+    },
+    {
+     "slug": "hammon",
+     "tier": "D",
+     "score": 45.4
+    },
+    {
+     "slug": "leander",
+     "tier": "D",
+     "score": 45.1
+    },
+    {
+     "slug": "syrenna",
+     "tier": "D",
+     "score": 45.0
+    },
+    {
+     "slug": "clarus",
+     "tier": "D",
+     "score": 44.8
+    },
+    {
+     "slug": "ranath",
+     "tier": "D",
+     "score": 44.6
+    },
+    {
+     "slug": "liruna",
+     "tier": "D",
+     "score": 44.1
+    },
+    {
+     "slug": "vos",
+     "tier": "D",
+     "score": 44.0
+    },
+    {
+     "slug": "roddin",
+     "tier": "D",
+     "score": 43.8
+    },
+    {
+     "slug": "rekki",
+     "tier": "D",
+     "score": 43.6
+    },
+    {
+     "slug": "stonn",
+     "tier": "D",
+     "score": 43.4
+    },
+    {
+     "slug": "grakka",
+     "tier": "D",
+     "score": 42.8
+    },
+    {
+     "slug": "renesse",
+     "tier": "D",
+     "score": 39.8
+    },
+    {
+     "slug": "remile",
+     "tier": "D",
+     "score": 38.8
+    },
+    {
+     "slug": "klare",
+     "tier": "D",
+     "score": 37.1
+    },
+    {
+     "slug": "jatoe",
+     "tier": "D",
+     "score": 36.7
+    },
+    {
+     "slug": "rano",
+     "tier": "D",
+     "score": 36.3
+    },
+    {
+     "slug": "mellia",
+     "tier": "D",
+     "score": 36.1
+    },
+    {
+     "slug": "dinea",
+     "tier": "D",
+     "score": 36.1
+    },
+    {
+     "slug": "atriu",
+     "tier": "D",
+     "score": 47.7
+    },
+    {
+     "slug": "rudgar",
+     "tier": "D",
+     "score": 47.4
+    },
+    {
+     "slug": "desmara",
+     "tier": "D",
+     "score": 46.4
+    },
+    {
+     "slug": "stila",
+     "tier": "D",
+     "score": 46.0
+    },
+    {
+     "slug": "prisella",
+     "tier": "D",
+     "score": 44.1
+    },
+    {
+     "slug": "bea",
+     "tier": "D",
+     "score": 43.7
+    },
+    {
+     "slug": "dimistia",
+     "tier": "D",
+     "score": 38.3
+    },
+    {
+     "slug": "mulla",
+     "tier": "D",
+     "score": 42.5
+    },
+    {
+     "slug": "droviss",
+     "tier": "D",
+     "score": 41.7
+    },
+    {
+     "slug": "hallea",
+     "tier": "D",
+     "score": 40.7
+    },
+    {
+     "slug": "rufin",
+     "tier": "D",
+     "score": 40.5
+    },
+    {
+     "slug": "thiselle",
+     "tier": "D",
+     "score": 39.3
+    },
+    {
+     "slug": "gillum",
+     "tier": "D",
+     "score": 38.0
+    },
+    {
+     "slug": "mazzen",
+     "tier": "D",
+     "score": 37.9
+    },
+    {
+     "slug": "solnor",
+     "tier": "D",
+     "score": 37.6
+    },
+    {
+     "slug": "kamiwa",
+     "tier": "D",
+     "score": 37.1
+    },
+    {
+     "slug": "bowrai",
+     "tier": "E",
+     "score": 35.3
+    },
+    {
+     "slug": "jyuka",
+     "tier": "E",
+     "score": 34.6
+    },
+    {
+     "slug": "ruesca",
+     "tier": "E",
+     "score": 33.7
+    },
+    {
+     "slug": "darus",
+     "tier": "E",
+     "score": 33.6
+    },
+    {
+     "slug": "lukos",
+     "tier": "E",
+     "score": 32.5
+    },
+    {
+     "slug": "kottra",
+     "tier": "E",
+     "score": 32.3
+    },
+    {
+     "slug": "vixara",
+     "tier": "E",
+     "score": 31.9
+    },
+    {
+     "slug": "noltis",
+     "tier": "E",
+     "score": 35.4
+    },
+    {
+     "slug": "bosko",
+     "tier": "E",
+     "score": 34.9
+    },
+    {
+     "slug": "ranme",
+     "tier": "E",
+     "score": 35.4
+    },
+    {
+     "slug": "meldrun",
+     "tier": "E",
+     "score": 35.3
+    },
+    {
+     "slug": "sivuun",
+     "tier": "E",
+     "score": 31.7
+    },
+    {
+     "slug": "evelise",
+     "tier": "E",
+     "score": 30.5
+    },
+    {
+     "slug": "shalla",
+     "tier": "E",
+     "score": 29.7
+    },
+    {
+     "slug": "chaddeus",
+     "tier": "E",
+     "score": 29.5
+    },
+    {
+     "slug": "morriga",
+     "tier": "E",
+     "score": 26.9
+    }
+   ]
+  }
+ }
+}

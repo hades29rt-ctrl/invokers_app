@@ -1,0 +1,329 @@
+{
+ "source": "Classements des Invokers par critère de combat, relevés sur les pages de boss enregistrées par l'utilisateur (usage personnel)",
+ "bosses": {
+  "ulgorim": {
+   "name": "Ulgorim",
+   "criteria": [
+    {
+     "id": "blight-tolerance",
+     "title": "Tolérance Putréfaction",
+     "importance": "bonus",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "200 à 209 % de tolérance",
+       "members": [
+        "asprill",
+        "aumnis",
+        "charvaine",
+        "gawara",
+        "grimnall",
+        "kanraku",
+        "luxare",
+        "moros",
+        "raziel",
+        "vakia",
+        "virtus"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "150 à 159 % de tolérance",
+       "members": [
+        "aleksu",
+        "avria",
+        "ballus",
+        "braith",
+        "brunna",
+        "dannos",
+        "gillum",
+        "gondo",
+        "grunid",
+        "humi",
+        "ivory",
+        "lazenne",
+        "madalea",
+        "mafis",
+        "misuke",
+        "nyctra",
+        "pyla",
+        "ranath",
+        "sabado",
+        "sanctus",
+        "sarienne",
+        "selisa",
+        "silanth",
+        "veyna",
+        "vinris",
+        "zalasi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "daze-tolerance",
+     "title": "Tolérance Étourdissement",
+     "importance": "bonus",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "200 à 209 % de tolérance",
+       "members": [
+        "aethis",
+        "akrila",
+        "gawara",
+        "gralmund",
+        "kanraku",
+        "kryxa",
+        "lucentia",
+        "luxare",
+        "moros",
+        "ozmol",
+        "raziel",
+        "senhachi",
+        "virtus",
+        "wrakk"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "150 à 159 % de tolérance",
+       "members": [
+        "aleksu",
+        "astri",
+        "belmor",
+        "caileth",
+        "dosoji",
+        "dylaine",
+        "fulrik",
+        "hallea",
+        "kalix",
+        "kisanka",
+        "kolan",
+        "lazenne",
+        "malgar",
+        "nyctra",
+        "ortak",
+        "paralia",
+        "pyla",
+        "sanctus",
+        "sodama",
+        "ulsos",
+        "vaelith",
+        "veyna",
+        "zalasi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "target-switching",
+     "title": "Bascule de cible + Attaquant à distance",
+     "importance": "essential",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "adéquation maximale",
+       "members": [
+        "marilla",
+        "vanato",
+        "matescu",
+        "stade",
+        "sakamoji",
+        "kanraku",
+        "dusca",
+        "lucentia",
+        "aethis",
+        "moros",
+        "aldous",
+        "ozmol",
+        "gurgos",
+        "devi",
+        "cezal",
+        "thalbrennar",
+        "mawzo",
+        "caileth"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "adéquation 90 à 99",
+       "members": [
+        "vakia",
+        "kris",
+        "tuskax",
+        "shadek",
+        "senhachi",
+        "sarienne",
+        "aumnis",
+        "brandis",
+        "durlag",
+        "alasinthe",
+        "raziel",
+        "virtus",
+        "roxxi-gumm",
+        "lektrine",
+        "kisanka",
+        "sildrea",
+        "tatsulow"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "boss-damage",
+     "title": "DPS sur le boss",
+     "importance": "essential",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "adéquation maximale",
+       "members": [
+        "marilla",
+        "vanato",
+        "matescu",
+        "stade",
+        "kanraku",
+        "dusca",
+        "sakamoji",
+        "ozmol",
+        "devi",
+        "lucentia",
+        "cezal",
+        "thalbrennar",
+        "aethis"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "adéquation 90 à 99",
+       "members": [
+        "vakia",
+        "kris",
+        "shadek",
+        "tuskax",
+        "senhachi",
+        "gurgos",
+        "aumnis",
+        "brandis",
+        "mawzo",
+        "sarienne",
+        "raziel",
+        "roxxi-gumm",
+        "kisanka",
+        "virtus"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "heal-reduction",
+     "title": "Réduction de soin",
+     "importance": "essential",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "100 % du temps",
+       "members": [
+        "nautila",
+        "ruthos",
+        "mafis"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "80 à 89 % du temps",
+       "members": [
+        "matescu"
+       ]
+      },
+      {
+       "rank": 3,
+       "label": "Troisième palier",
+       "description": "70 à 79 % du temps",
+       "members": [
+        "gladstone",
+        "lucentia",
+        "raziel",
+        "veyna",
+        "nirvelle"
+       ]
+      },
+      {
+       "rank": 4,
+       "label": "Palier 4",
+       "description": "60 à 69 % du temps",
+       "members": [
+        "gawara",
+        "lazenne"
+       ]
+      },
+      {
+       "rank": 5,
+       "label": "Palier 5",
+       "description": "50 à 59 % du temps",
+       "members": [
+        "aleksu",
+        "pyla",
+        "ballus",
+        "ortak"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "debuff-extension",
+     "title": "Prolongation des malus",
+     "importance": "important",
+     "tiers": [
+      {
+       "rank": 1,
+       "label": "Meilleur palier",
+       "description": "adéquation maximale",
+       "members": [
+        "khrono"
+       ]
+      },
+      {
+       "rank": 2,
+       "label": "Deuxième palier",
+       "description": "adéquation 90 à 99",
+       "members": [
+        "plaxi"
+       ]
+      },
+      {
+       "rank": 3,
+       "label": "Troisième palier",
+       "description": "adéquation 70 à 79",
+       "members": [
+        "plumia",
+        "setira",
+        "fulrik"
+       ]
+      },
+      {
+       "rank": 4,
+       "label": "Palier 4",
+       "description": "adéquation 60 à 69",
+       "members": [
+        "lektrine",
+        "charvaine"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

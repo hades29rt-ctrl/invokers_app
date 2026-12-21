@@ -1,0 +1,3391 @@
+{
+ "source": "Données de classe, faction et effets relevées sur la page « Tous les Invokers » enregistrée par l'utilisateur (usage personnel)",
+ "characters": {
+  "Akara": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "mana-burn"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "akara"
+  },
+  "Akrila": {
+   "class": "support",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "mana-burn"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-combo-accuracy",
+    "debuff-skill-recovery-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "buff-duration-shortening",
+    "debuff-removal"
+   ],
+   "slug": "akrila"
+  },
+  "Alasinthe": {
+   "class": "ranged",
+   "faction": "magi",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-critical-rate",
+    "buff-critical-damage",
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "alasinthe"
+  },
+  "Aldous": {
+   "class": "ranged",
+   "faction": "magi",
+   "tolerances": [
+    "nightmare",
+    "fatigue"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-move-speed",
+    "block-anima-skill",
+    "debuff-damage-taken",
+    "burn"
+   ],
+   "mechanics": [
+    "mana-loss"
+   ],
+   "slug": "aldous"
+  },
+  "Aleksu": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "debuff-defense",
+    "debuff-attack",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "aleksu"
+  },
+  "Almea": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack",
+    "freeze"
+   ],
+   "mechanics": [],
+   "slug": "almea"
+  },
+  "Anarose": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-defense"
+   ],
+   "debuffs": [
+    "debuff-move-speed"
+   ],
+   "mechanics": [],
+   "slug": "anarose"
+  },
+  "Annis": {
+   "class": "tank",
+   "faction": "freeborn",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-dodge-chance"
+   ],
+   "debuffs": [
+    "debuff-resistance",
+    "stun"
+   ],
+   "mechanics": [],
+   "slug": "annis"
+  },
+  "Arami": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-critical-damage"
+   ],
+   "debuffs": [
+    "debuff-defense"
+   ],
+   "mechanics": [],
+   "slug": "arami"
+  },
+  "Ardell": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "block-passive-effects",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "buff-steal"
+   ],
+   "slug": "ardell"
+  },
+  "Arissa": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-defense"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "arissa"
+  },
+  "Asprill": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "paralysis",
+    "blight"
+   ],
+   "buffs": [
+    "unkillable",
+    "shield",
+    "buff-defense",
+    "decrease-damage-shield",
+    "buff-attack",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "asprill"
+  },
+  "Astri": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-move-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "astri"
+  },
+  "Atanna": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "taunt",
+    "debuff-attack",
+    "debuff-combo-speed",
+    "debuff-critical-rate"
+   ],
+   "mechanics": [],
+   "slug": "atanna"
+  },
+  "Atriu": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-buff",
+    "debuff-combo-accuracy",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "atriu"
+  },
+  "Avria": {
+   "class": "ranged",
+   "faction": "freeborn",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "buff-steal"
+   ],
+   "slug": "avria"
+  },
+  "Azuma": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "launch",
+    "debuff-resistance",
+    "debuff-defense",
+    "debuff-damage-taken",
+    "stun",
+    "curse",
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "azuma"
+  },
+  "Ballus": {
+   "class": "tank",
+   "faction": "lightseekers",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "taunt",
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "ballus"
+  },
+  "Bastrel": {
+   "class": "tank",
+   "faction": "magi",
+   "tolerances": [
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack",
+    "shock",
+    "debuff-resistance"
+   ],
+   "mechanics": [],
+   "slug": "bastrel"
+  },
+  "Battarok": {
+   "class": "tank",
+   "faction": "ironbands",
+   "tolerances": [
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-buff",
+    "stun",
+    "debuff-defense",
+    "debuff-skill-speed"
+   ],
+   "mechanics": [],
+   "slug": "battarok"
+  },
+  "Bea": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "frost"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-resistance"
+   ],
+   "mechanics": [],
+   "slug": "bea"
+  },
+  "Belmor": {
+   "class": "tank",
+   "faction": "stonehearts",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [
+    "shield",
+    "block-debuff"
+   ],
+   "debuffs": [
+    "debuff-attack",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "belmor"
+  },
+  "Benierre": {
+   "class": "melee",
+   "faction": "magi",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "shock"
+   ],
+   "mechanics": [],
+   "slug": "benierre"
+  },
+  "Benkoro": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "pull"
+   ],
+   "slug": "benkoro"
+  },
+  "Braith": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed"
+   ],
+   "mechanics": [
+    "buff-removal"
+   ],
+   "slug": "braith"
+  },
+  "Brandis": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "brandis"
+  },
+  "Brotten": {
+   "class": "tank",
+   "faction": "stonehearts",
+   "tolerances": [
+    "crush"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack"
+   ],
+   "mechanics": [
+    "buff-removal"
+   ],
+   "slug": "brotten"
+  },
+  "Bruk": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "curse",
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "bruk"
+  },
+  "Brunna": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [
+    "buff-skill-speed",
+    "buff-critical-damage"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "brunna"
+  },
+  "Bryneth": {
+   "class": "tank",
+   "faction": "stonehearts",
+   "tolerances": [
+    "crush"
+   ],
+   "buffs": [
+    "reflect-damage"
+   ],
+   "debuffs": [
+    "debuff-attack",
+    "taunt"
+   ],
+   "mechanics": [],
+   "slug": "bryneth"
+  },
+  "Caileth": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "daze",
+    "mana-burn"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "debuff-move-speed",
+    "root"
+   ],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "caileth"
+  },
+  "Caladras": {
+   "class": "tank",
+   "faction": "eldrin",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [
+    "protect"
+   ],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-damage-taken",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "caladras"
+  },
+  "Cezal": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "crush",
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "buff-removal",
+    "buff-duration-shortening"
+   ],
+   "slug": "cezal"
+  },
+  "Charvaine": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [
+    "buff-combo-speed",
+    "buff-dodge-chance",
+    "buff-defense",
+    "shield",
+    "buff-attack",
+    "buff-critical-rate",
+    "buff-skill-recovery-speed",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "charvaine"
+  },
+  "Clarus": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "nightmare"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "clarus"
+  },
+  "Confar": {
+   "class": "tank",
+   "faction": "eldrin",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [
+    "shield",
+    "buff-defense"
+   ],
+   "debuffs": [
+    "debuff-resistance",
+    "burn",
+    "debuff-defense"
+   ],
+   "mechanics": [],
+   "slug": "confar"
+  },
+  "Cordus": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "launch",
+    "debuff-combo-accuracy"
+   ],
+   "mechanics": [],
+   "slug": "cordus"
+  },
+  "Corvith": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-critical-rate",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "corvith"
+  },
+  "Crestelle": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-dodge-chance",
+    "block-debuff",
+    "block-control-debuff",
+    "buff-defense",
+    "buff-damage-taken",
+    "invincibility",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "crestelle"
+  },
+  "Dannos": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-damage-taken",
+    "shock"
+   ],
+   "mechanics": [],
+   "slug": "dannos"
+  },
+  "Desmara": {
+   "class": "ranged",
+   "faction": "magi",
+   "tolerances": [
+    "nightmare"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-move-speed",
+    "freeze"
+   ],
+   "mechanics": [],
+   "slug": "desmara"
+  },
+  "Devi": {
+   "class": "melee",
+   "faction": "magi",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-skill-recovery-speed",
+    "buff-critical-damage"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "devi"
+  },
+  "Dosoji": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "dosoji"
+  },
+  "Droviss": {
+   "class": "support",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-critical-rate"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "droviss"
+  },
+  "Durboll": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "nightmare",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-skill-recovery-speed",
+    "debuff-skill-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "durboll"
+  },
+  "Durlag": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "durlag"
+  },
+  "Dusca": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "dusca"
+  },
+  "Dylaine": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-damage-taken"
+   ],
+   "debuffs": [
+    "debuff-attack",
+    "debuff-combo-accuracy",
+    "debuff-damage-taken",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "dylaine"
+  },
+  "Elinis": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "launch",
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "elinis"
+  },
+  "Erdix": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "buff-steal",
+    "buff-duration-shortening"
+   ],
+   "slug": "erdix"
+  },
+  "Falrae": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-buff"
+   ],
+   "mechanics": [
+    "buff-steal"
+   ],
+   "slug": "falrae"
+  },
+  "Fenrich": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "frost"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack"
+   ],
+   "mechanics": [
+    "cooldown-increase",
+    "mana-loss"
+   ],
+   "slug": "fenrich"
+  },
+  "Fulrik": {
+   "class": "support",
+   "faction": "stonehearts",
+   "tolerances": [
+    "daze",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-skill-recovery-speed",
+    "buff-attack",
+    "buff-combo-speed",
+    "shield",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "fulrik"
+  },
+  "Furnos": {
+   "class": "tank",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-move-speed",
+    "buff-critical-rate",
+    "buff-critical-damage"
+   ],
+   "debuffs": [
+    "debuff-damage-taken",
+    "taunt",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "furnos"
+  },
+  "Ganbuku": {
+   "class": "tank",
+   "faction": "cambion",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received"
+   ],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "ganbuku"
+  },
+  "Garnatt": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "nightmare"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "garnatt"
+  },
+  "Gawara": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "reduce-healing-received",
+    "debuff-resistance",
+    "debuff-defense",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "gawara"
+  },
+  "Gemm": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "mana-burn"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-defense",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "gemm"
+  },
+  "Gillum": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-critical-rate",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "gillum"
+  },
+  "Gladstone": {
+   "class": "tank",
+   "faction": "freeborn",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-defense",
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-damage-taken",
+    "block-passive-effects",
+    "reduce-healing-received",
+    "debuff-critical-rate",
+    "debuff-combo-speed",
+    "debuff-defense",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "gladstone"
+  },
+  "Gohshu": {
+   "class": "tank",
+   "faction": "cambion",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-defense"
+   ],
+   "mechanics": [],
+   "slug": "gohshu"
+  },
+  "Gondo": {
+   "class": "tank",
+   "faction": "cambion",
+   "tolerances": [
+    "paralysis",
+    "blight"
+   ],
+   "buffs": [
+    "shield",
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "shock",
+    "debuff-combo-accuracy",
+    "taunt",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "gondo"
+  },
+  "Gralmund": {
+   "class": "support",
+   "faction": "stonehearts",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "buff-defense"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-resistance",
+    "debuff-critical-rate",
+    "debuff-attack",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "gralmund"
+  },
+  "Granus": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush"
+   ],
+   "buffs": [
+    "buff-resistance",
+    "shield"
+   ],
+   "debuffs": [
+    "taunt"
+   ],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "granus"
+  },
+  "Granvil": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "block-passive-effects"
+   ],
+   "mechanics": [
+    "buff-steal"
+   ],
+   "slug": "granvil"
+  },
+  "Grimnall": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "grimnall"
+  },
+  "Grunid": {
+   "class": "ranged",
+   "faction": "stonehearts",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "grunid"
+  },
+  "Gurgos": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "curse",
+    "block-revive",
+    "stun",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "pull",
+    "buff-steal"
+   ],
+   "slug": "gurgos"
+  },
+  "Gyllad": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "nightmare",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-move-speed",
+    "debuff-resistance",
+    "burn"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "gyllad"
+  },
+  "Hallea": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "hallea"
+  },
+  "Hammon": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "paralysis"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "hammon"
+  },
+  "Hara": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "burn",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "hara"
+  },
+  "Hasuna": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "mana-shock",
+    "mana-burn"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "root",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "cooldown-increase",
+    "pull",
+    "mana-loss"
+   ],
+   "slug": "hasuna"
+  },
+  "Humi": {
+   "class": "ranged",
+   "faction": "beastbloods",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "humi"
+  },
+  "Hundrik": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "hundrik"
+  },
+  "Ignar": {
+   "class": "ranged",
+   "faction": "ironbands",
+   "tolerances": [
+    "crush"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "root",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "ignar"
+  },
+  "Incizza": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-resistance",
+    "debuff-defense",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "incizza"
+  },
+  "Iristeia": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-resistance",
+    "debuff-attack",
+    "block-active-skills",
+    "debuff-defense",
+    "curse",
+    "block-revive",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "iristeia"
+  },
+  "Ivory": {
+   "class": "ranged",
+   "faction": "freeborn",
+   "tolerances": [
+    "paralysis",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-passive-effects",
+    "debuff-defense",
+    "block-buff"
+   ],
+   "mechanics": [],
+   "slug": "ivory"
+  },
+  "Jutsubo": {
+   "class": "support",
+   "faction": "cambion",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-defense"
+   ],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-attack",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "cooldown-increase"
+   ],
+   "slug": "jutsubo"
+  },
+  "Kaelis": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "buff-duration-shortening",
+    "debuff-transfer"
+   ],
+   "slug": "kaelis"
+  },
+  "Kalistia": {
+   "class": "tank",
+   "faction": "lightseekers",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "reflect-damage"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-attack",
+    "taunt"
+   ],
+   "mechanics": [],
+   "slug": "kalistia"
+  },
+  "Kalix": {
+   "class": "ranged",
+   "faction": "lightseekers",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-attack",
+    "burn"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "kalix"
+  },
+  "Kamiwa": {
+   "class": "support",
+   "faction": "cambion",
+   "tolerances": [
+    "crush"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "kamiwa"
+  },
+  "Kandra": {
+   "class": "tank",
+   "faction": "ironbands",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "reflect-damage",
+    "decrease-damage-shield",
+    "shield",
+    "protect"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "kandra"
+  },
+  "Kanraku": {
+   "class": "ranged",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "burn",
+    "launch",
+    "stun",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "kanraku"
+  },
+  "Kera": {
+   "class": "ranged",
+   "faction": "freeborn",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-attack"
+   ],
+   "debuffs": [
+    "debuff-combo-accuracy",
+    "block-active-skills"
+   ],
+   "mechanics": [],
+   "slug": "kera"
+  },
+  "Khrono": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-skill-recovery-speed",
+    "buff-skill-speed"
+   ],
+   "debuffs": [
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "cooldown-increase",
+    "buff-duration-shortening"
+   ],
+   "slug": "khrono"
+  },
+  "Kimoku": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun",
+    "debuff-move-speed",
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "kimoku"
+  },
+  "Kisanka": {
+   "class": "ranged",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-attack"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-damage-taken",
+    "debuff-attack",
+    "debuff-critical-rate"
+   ],
+   "mechanics": [],
+   "slug": "kisanka"
+  },
+  "Klissa": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-attack"
+   ],
+   "debuffs": [
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "klissa"
+  },
+  "Kolan": {
+   "class": "tank",
+   "faction": "freeborn",
+   "tolerances": [
+    "daze",
+    "mana-burn"
+   ],
+   "buffs": [
+    "shield",
+    "reflect-damage"
+   ],
+   "debuffs": [
+    "launch",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "kolan"
+  },
+  "Kollodon": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "kollodon"
+  },
+  "Kosmi": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "debuff-defense",
+    "block-buff"
+   ],
+   "mechanics": [
+    "buff-steal"
+   ],
+   "slug": "kosmi"
+  },
+  "Kotsuga": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "burn",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "kotsuga"
+  },
+  "Kravul": {
+   "class": "support",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [
+    "continuous-healing",
+    "buff-damage-taken",
+    "block-control-debuff",
+    "buff-dodge-chance"
+   ],
+   "debuffs": [
+    "debuff-resistance",
+    "launch",
+    "debuff-combo-accuracy"
+   ],
+   "mechanics": [],
+   "slug": "kravul"
+  },
+  "Kryxa": {
+   "class": "tank",
+   "faction": "ironbands",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "block-debuff",
+    "protect"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-critical-rate",
+    "debuff-skill-recovery-speed",
+    "debuff-attack",
+    "taunt"
+   ],
+   "mechanics": [],
+   "slug": "kryxa"
+  },
+  "Kyoze": {
+   "class": "tank",
+   "faction": "cambion",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "increase-max-health",
+    "buff-combo-speed"
+   ],
+   "debuffs": [
+    "taunt",
+    "debuff-attack",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "kyoze"
+  },
+  "Lazenne": {
+   "class": "tank",
+   "faction": "magi",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [
+    "shield",
+    "buff-duration-extension"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "reduce-healing-received",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "lazenne"
+  },
+  "Leander": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [
+    "buff-critical-damage"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "buff-steal"
+   ],
+   "slug": "leander"
+  },
+  "Lektrine": {
+   "class": "melee",
+   "faction": "magi",
+   "tolerances": [
+    "mana-shock",
+    "mana-burn"
+   ],
+   "buffs": [
+    "buff-skill-recovery-speed"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "shock",
+    "launch",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "lektrine"
+  },
+  "Liruna": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "liruna"
+  },
+  "Lithat": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "curse",
+    "block-revive",
+    "burn"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "buff-steal",
+    "pull",
+    "buff-duration-shortening"
+   ],
+   "slug": "lithat"
+  },
+  "Lothac": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "nightmare"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-damage-taken"
+   ],
+   "mechanics": [
+    "push",
+    "cooldown-increase"
+   ],
+   "slug": "lothac"
+  },
+  "Lumisa": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-attack",
+    "revive"
+   ],
+   "debuffs": [
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "lumisa"
+  },
+  "Lusis": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "crush",
+    "atrophy"
+   ],
+   "buffs": [
+    "buff-critical-rate"
+   ],
+   "debuffs": [
+    "curse",
+    "block-revive",
+    "shock"
+   ],
+   "mechanics": [],
+   "slug": "lusis"
+  },
+  "Luxare": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [
+    "shield",
+    "buff-move-speed",
+    "buff-resistance",
+    "block-debuff",
+    "block-control-debuff"
+   ],
+   "debuffs": [
+    "block-ultimate-skill",
+    "debuff-combo-accuracy",
+    "debuff-accuracy"
+   ],
+   "mechanics": [
+    "buff-duration-shortening"
+   ],
+   "slug": "luxare"
+  },
+  "Madalea": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "burn",
+    "debuff-defense",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "madalea"
+  },
+  "Mafis": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-damage-taken",
+    "reduce-healing-received"
+   ],
+   "mechanics": [],
+   "slug": "mafis"
+  },
+  "Malgar": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [
+    "buff-combo-speed"
+   ],
+   "debuffs": [
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "malgar"
+  },
+  "Marilla": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-critical-damage",
+    "buff-skill-speed",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "marilla"
+  },
+  "Matescu": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "debuff-combo-accuracy",
+    "debuff-defense",
+    "shock",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "matescu"
+  },
+  "Meldrun": {
+   "class": "support",
+   "faction": "stonehearts",
+   "tolerances": [
+    "paralysis"
+   ],
+   "buffs": [
+    "continuous-healing",
+    "buff-skill-recovery-speed"
+   ],
+   "debuffs": [
+    "debuff-combo-accuracy",
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "meldrun"
+  },
+  "Misuke": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received"
+   ],
+   "mechanics": [],
+   "slug": "misuke"
+  },
+  "Moldak": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "crush",
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed",
+    "stun"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "moldak"
+  },
+  "Moros": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "shock"
+   ],
+   "mechanics": [],
+   "slug": "moros"
+  },
+  "Nautila": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "block-buff",
+    "block-passive-effects",
+    "reduce-healing-received",
+    "debuff-combo-accuracy",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "buff-duration-shortening"
+   ],
+   "slug": "nautila"
+  },
+  "Nioko": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-active-skills",
+    "curse",
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "nioko"
+  },
+  "Nirvelle": {
+   "class": "support",
+   "faction": "nocturna",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-attack",
+    "unkillable",
+    "buff-critical-rate",
+    "revive"
+   ],
+   "debuffs": [
+    "reduce-healing-received",
+    "debuff-accuracy",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "nirvelle"
+  },
+  "Nistoru": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-move-speed",
+    "shield",
+    "buff-attack"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "nistoru"
+  },
+  "Nyctra": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-damage-taken",
+    "bleed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-instant-tick"
+   ],
+   "slug": "nyctra"
+  },
+  "Orchira": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy"
+   ],
+   "mechanics": [],
+   "slug": "orchira"
+  },
+  "Orielle": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "orielle"
+  },
+  "Ortak": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "stun"
+   ],
+   "mechanics": [],
+   "slug": "ortak"
+  },
+  "Orvadal": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "mana-shock"
+   ],
+   "buffs": [
+    "buff-skill-recovery-speed"
+   ],
+   "debuffs": [
+    "debuff-combo-speed"
+   ],
+   "mechanics": [],
+   "slug": "orvadal"
+  },
+  "Ozmol": {
+   "class": "ranged",
+   "faction": "ironbands",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-attack",
+    "debuff-skill-speed",
+    "debuff-combo-accuracy",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "ozmol"
+  },
+  "Paralia": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun",
+    "reduce-healing-received",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "paralia"
+  },
+  "Plaxi": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-skill-recovery-speed",
+    "shield",
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "plaxi"
+  },
+  "Plumia": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-attack",
+    "block-debuff",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "plumia"
+  },
+  "Pyla": {
+   "class": "support",
+   "faction": "ironbands",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "reduce-healing-received"
+   ],
+   "mechanics": [],
+   "slug": "pyla"
+  },
+  "Quinnto": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-combo-speed",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "quinnto"
+  },
+  "Ranath": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [
+    "buff-move-speed",
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "ranath"
+  },
+  "Ravizia": {
+   "class": "support",
+   "faction": "nocturna",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [
+    "shield",
+    "continuous-healing",
+    "buff-attack",
+    "buff-resistance"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-attack",
+    "debuff-combo-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "ravizia"
+  },
+  "Raziel": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "debuff-combo-speed",
+    "reduce-healing-received",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "raziel"
+  },
+  "Redd Riot": {
+   "class": "ranged",
+   "faction": "stonehearts",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "curse",
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "redd-riot"
+  },
+  "Ricklow": {
+   "class": "ranged",
+   "faction": "magi",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "burn"
+   ],
+   "mechanics": [
+    "buff-removal"
+   ],
+   "slug": "ricklow"
+  },
+  "Rikharel": {
+   "class": "tank",
+   "faction": "eldrin",
+   "tolerances": [
+    "mana-shock",
+    "mana-burn"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-combo-speed",
+    "taunt",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "rikharel"
+  },
+  "Rilven": {
+   "class": "ranged",
+   "faction": "stonehearts",
+   "tolerances": [
+    "mana-shock"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun"
+   ],
+   "mechanics": [],
+   "slug": "rilven"
+  },
+  "Roxxi & Gumm": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "block-control-debuff",
+    "block-debuff"
+   ],
+   "debuffs": [
+    "stun",
+    "debuff-skill-recovery-speed",
+    "debuff-attack",
+    "debuff-critical-rate",
+    "debuff-move-speed",
+    "launch"
+   ],
+   "mechanics": [
+    "mana-loss"
+   ],
+   "slug": "roxxi-gumm"
+  },
+  "Rufin": {
+   "class": "support",
+   "faction": "stonehearts",
+   "tolerances": [
+    "paralysis"
+   ],
+   "buffs": [
+    "shield",
+    "buff-attack",
+    "buff-combo-speed"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "rufin"
+  },
+  "Ruthos": {
+   "class": "tank",
+   "faction": "lightseekers",
+   "tolerances": [
+    "nightmare",
+    "fatigue"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-move-speed",
+    "reduce-healing-received",
+    "launch"
+   ],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "ruthos"
+  },
+  "Rynn": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "rynn"
+  },
+  "Sabado": {
+   "class": "ranged",
+   "faction": "freeborn",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [
+    "buff-critical-rate",
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sabado"
+  },
+  "Sabi": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-move-speed"
+   ],
+   "debuffs": [
+    "debuff-damage-taken",
+    "debuff-move-speed",
+    "bleed"
+   ],
+   "mechanics": [
+    "pull"
+   ],
+   "slug": "sabi"
+  },
+  "Saducine": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "mana-shock",
+    "mana-burn"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-damage-taken",
+    "debuff-defense",
+    "debuff-attack",
+    "debuff-critical-rate",
+    "debuff-combo-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "saducine"
+  },
+  "Sakamoji": {
+   "class": "melee",
+   "faction": "cambion",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "block-control-debuff",
+    "buff-combo-speed"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sakamoji"
+  },
+  "Sanctus": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "stun",
+    "launch"
+   ],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "sanctus"
+  },
+  "Sarienne": {
+   "class": "ranged",
+   "faction": "magi",
+   "tolerances": [
+    "mana-shock",
+    "blight"
+   ],
+   "buffs": [
+    "buff-critical-rate",
+    "buff-critical-damage"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sarienne"
+  },
+  "Sebastin": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-dodge-chance",
+    "continuous-healing",
+    "buff-critical-rate",
+    "buff-critical-damage",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sebastin"
+  },
+  "Selisa": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-move-speed",
+    "stun"
+   ],
+   "mechanics": [],
+   "slug": "selisa"
+  },
+  "Senhachi": {
+   "class": "ranged",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-move-speed",
+    "debuff-defense",
+    "debuff-skill-recovery-speed",
+    "debuff-attack",
+    "launch"
+   ],
+   "mechanics": [
+    "push",
+    "cooldown-increase"
+   ],
+   "slug": "senhachi"
+  },
+  "Sethisal": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [
+    "block-control-debuff",
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sethisal"
+  },
+  "Shadek": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "root",
+    "curse",
+    "block-revive",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "shadek"
+  },
+  "Shibami": {
+   "class": "ranged",
+   "faction": "cambion",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "burn"
+   ],
+   "mechanics": [
+    "cooldown-increase",
+    "debuff-instant-tick"
+   ],
+   "slug": "shibami"
+  },
+  "Silanth": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "launch",
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "silanth"
+  },
+  "Sildrea": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun",
+    "debuff-damage-taken",
+    "debuff-move-speed",
+    "launch"
+   ],
+   "mechanics": [
+    "cooldown-increase",
+    "pull"
+   ],
+   "slug": "sildrea"
+  },
+  "Sinndra": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "sinndra"
+  },
+  "Sitri": {
+   "class": "melee",
+   "faction": "beastbloods",
+   "tolerances": [
+    "mana-shock"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "sitri"
+  },
+  "Sivuun": {
+   "class": "support",
+   "faction": "nocturna",
+   "tolerances": [
+    "atrophy"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-critical-rate",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "sivuun"
+  },
+  "Skoloss": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "block-debuff",
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "debuff-attack",
+    "taunt",
+    "debuff-damage-taken",
+    "stun"
+   ],
+   "mechanics": [
+    "debuff-transfer",
+    "debuff-removal",
+    "pull"
+   ],
+   "slug": "skoloss"
+  },
+  "Skrimp": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "mana-shock"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "launch",
+    "stun",
+    "shock",
+    "debuff-attack",
+    "debuff-defense"
+   ],
+   "mechanics": [],
+   "slug": "skrimp"
+  },
+  "Slugg": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "curse",
+    "block-revive",
+    "debuff-resistance",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "slugg"
+  },
+  "Sodama": {
+   "class": "ranged",
+   "faction": "cambion",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-skill-speed",
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "bleed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "sodama"
+  },
+  "Solnor": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "mind-fog"
+   ],
+   "buffs": [
+    "continuous-healing"
+   ],
+   "debuffs": [
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "solnor"
+  },
+  "Stade": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-attack",
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "stade"
+  },
+  "Stonn": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "stun",
+    "debuff-move-speed"
+   ],
+   "mechanics": [],
+   "slug": "stonn"
+  },
+  "Stullda": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "launch",
+    "curse",
+    "block-revive"
+   ],
+   "mechanics": [],
+   "slug": "stullda"
+  },
+  "Syrenna": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "burn"
+   ],
+   "mechanics": [],
+   "slug": "syrenna"
+  },
+  "Syzoa": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-accuracy"
+   ],
+   "debuffs": [
+    "shock",
+    "curse",
+    "block-revive",
+    "debuff-damage-taken",
+    "debuff-defense",
+    "debuff-skill-recovery-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "syzoa"
+  },
+  "Tamana": {
+   "class": "melee",
+   "faction": "lightseekers",
+   "tolerances": [
+    "paralysis",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "debuff-defense",
+    "burn",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "tamana"
+  },
+  "Taranis": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy",
+    "debuff-attack",
+    "shock",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "taranis"
+  },
+  "Tassia": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "revive"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-attack",
+    "shock",
+    "debuff-combo-accuracy",
+    "launch"
+   ],
+   "mechanics": [
+    "debuff-removal",
+    "buff-duration-shortening"
+   ],
+   "slug": "tassia"
+  },
+  "Tatsulow": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [
+    "shield",
+    "protect",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "tatsulow"
+  },
+  "Tenso": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-resistance",
+    "stun",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "push"
+   ],
+   "slug": "tenso"
+  },
+  "Thalbrennar": {
+   "class": "melee",
+   "faction": "stonehearts",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "buff-critical-rate",
+    "buff-duration-extension",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "thalbrennar"
+  },
+  "Thylsa": {
+   "class": "support",
+   "faction": "eldrin",
+   "tolerances": [
+    "crush",
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-attack"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "root"
+   ],
+   "mechanics": [],
+   "slug": "thylsa"
+  },
+  "Tonhaka": {
+   "class": "support",
+   "faction": "freeborn",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [
+    "buff-combo-speed",
+    "buff-critical-rate",
+    "buff-critical-damage"
+   ],
+   "debuffs": [
+    "debuff-accuracy",
+    "launch"
+   ],
+   "mechanics": [],
+   "slug": "tonhaka"
+  },
+  "Tuskax": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [
+    "buff-attack",
+    "buff-critical-damage",
+    "block-debuff",
+    "titan-mana-gain"
+   ],
+   "debuffs": [
+    "launch",
+    "stun",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [
+    "buff-steal"
+   ],
+   "slug": "tuskax"
+  },
+  "Tyxil": {
+   "class": "melee",
+   "faction": "eldrin",
+   "tolerances": [
+    "mana-shock"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-resistance",
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "tyxil"
+  },
+  "Ulsos": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "daze",
+    "atrophy"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-resistance",
+    "debuff-defense",
+    "debuff-damage-taken",
+    "debuff-attack",
+    "debuff-combo-speed"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "ulsos"
+  },
+  "Vaelith": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "daze"
+   ],
+   "buffs": [
+    "buff-critical-damage",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "vaelith"
+  },
+  "Vagur": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "block-passive-effects",
+    "block-buff"
+   ],
+   "mechanics": [
+    "buff-duration-shortening",
+    "buff-steal"
+   ],
+   "slug": "vagur"
+  },
+  "Vakia": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "paralysis",
+    "blight"
+   ],
+   "buffs": [
+    "buff-attack"
+   ],
+   "debuffs": [
+    "bleed",
+    "stun"
+   ],
+   "mechanics": [
+    "debuff-instant-tick",
+    "pull"
+   ],
+   "slug": "vakia"
+  },
+  "Valentu": {
+   "class": "tank",
+   "faction": "nocturna",
+   "tolerances": [
+    "crush",
+    "mana-burn"
+   ],
+   "buffs": [
+    "protect"
+   ],
+   "debuffs": [
+    "debuff-attack",
+    "debuff-damage-taken",
+    "taunt",
+    "block-passive-effects"
+   ],
+   "mechanics": [],
+   "slug": "valentu"
+  },
+  "Vanato": {
+   "class": "ranged",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-shock",
+    "blood-rot"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-damage-taken"
+   ],
+   "mechanics": [
+    "buff-duration-shortening"
+   ],
+   "slug": "vanato"
+  },
+  "Veyna": {
+   "class": "ranged",
+   "faction": "freeborn",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "reduce-healing-received",
+    "block-active-skills",
+    "debuff-resistance"
+   ],
+   "mechanics": [
+    "pull",
+    "buff-removal"
+   ],
+   "slug": "veyna"
+  },
+  "Vinris": {
+   "class": "ranged",
+   "faction": "eldrin",
+   "tolerances": [
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "root",
+    "debuff-attack"
+   ],
+   "mechanics": [],
+   "slug": "vinris"
+  },
+  "Virtus": {
+   "class": "tank",
+   "faction": "lightseekers",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [
+    "block-debuff",
+    "buff-damage-taken",
+    "protect",
+    "buff-defense",
+    "revive"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "virtus"
+  },
+  "Volkam": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "buff-critical-rate",
+    "buff-critical-damage"
+   ],
+   "debuffs": [],
+   "mechanics": [
+    "debuff-removal"
+   ],
+   "slug": "volkam"
+  },
+  "Vorak": {
+   "class": "melee",
+   "faction": "ironbands",
+   "tolerances": [
+    "frost",
+    "mind-fog"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-defense",
+    "debuff-damage-taken",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "debuff-transfer"
+   ],
+   "slug": "vorak"
+  },
+  "Vos": {
+   "class": "melee",
+   "faction": "magi",
+   "tolerances": [
+    "fatigue"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-accuracy",
+    "launch",
+    "debuff-defense"
+   ],
+   "mechanics": [
+    "pull"
+   ],
+   "slug": "vos"
+  },
+  "Vunden": {
+   "class": "ranged",
+   "faction": "stonehearts",
+   "tolerances": [
+    "blood-rot"
+   ],
+   "buffs": [
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "vunden"
+  },
+  "Yusasa": {
+   "class": "support",
+   "faction": "cambion",
+   "tolerances": [
+    "nightmare",
+    "fatigue"
+   ],
+   "buffs": [
+    "continuous-healing"
+   ],
+   "debuffs": [
+    "debuff-move-speed",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [],
+   "slug": "yusasa"
+  },
+  "Zalasi": {
+   "class": "melee",
+   "faction": "freeborn",
+   "tolerances": [
+    "daze",
+    "blight"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "debuff-combo-speed",
+    "debuff-attack",
+    "debuff-defense",
+    "debuff-damage-taken"
+   ],
+   "mechanics": [],
+   "slug": "zalasi"
+  },
+  "Zenneris": {
+   "class": "support",
+   "faction": "ironbands",
+   "tolerances": [
+    "nightmare",
+    "mind-fog"
+   ],
+   "buffs": [
+    "buff-move-speed",
+    "buff-dodge-chance",
+    "titan-mana-gain"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "zenneris"
+  },
+  "Zhine": {
+   "class": "support",
+   "faction": "magi",
+   "tolerances": [
+    "frost",
+    "fatigue"
+   ],
+   "buffs": [
+    "shield"
+   ],
+   "debuffs": [
+    "debuff-defense",
+    "shock",
+    "debuff-duration-extension"
+   ],
+   "mechanics": [
+    "buff-removal"
+   ],
+   "slug": "zhine"
+  },
+  "Zirdel": {
+   "class": "melee",
+   "faction": "nocturna",
+   "tolerances": [
+    "mana-burn"
+   ],
+   "buffs": [],
+   "debuffs": [
+    "bleed"
+   ],
+   "mechanics": [],
+   "slug": "zirdel"
+  },
+  "Zirthia": {
+   "class": "support",
+   "faction": "lightseekers",
+   "tolerances": [
+    "crush",
+    "atrophy"
+   ],
+   "buffs": [
+    "shield",
+    "buff-resistance",
+    "buff-skill-speed",
+    "buff-skill-recovery-speed",
+    "buff-duration-extension"
+   ],
+   "debuffs": [],
+   "mechanics": [],
+   "slug": "zirthia"
+  }
+ }
+}
